@@ -41,7 +41,7 @@
   </g>
 
   <!-- Artistic Poster Header -->
-  <g transform="translate(1072.0 88)">
+  <g transform="translate(1072.0 112)">
     <g stroke-linecap="round" fill="none">
       <path d="M-435 -6 Q-380 -20 -328 -6" stroke="#62c3ee" stroke-width="5" opacity="0.82"/>
       <path d="M328 -6 Q380 -20 435 -6" stroke="#ff8d5c" stroke-width="5" opacity="0.82"/>
@@ -59,10 +59,6 @@
       <text x="0" y="0" font-family="'FZShuTi', 'Cooper Black', 'Microsoft YaHei', sans-serif" font-size="78" font-weight="900" letter-spacing="6"
             fill="url(#poster_title_grad)">溜溜梅 COLLAB</text>
     </g>
-
-    <!-- Subtitle Pill -->
-    <rect x="-270" y="30" width="540" height="34" rx="17" fill="#ffffff" fill-opacity="0.92" stroke="#a6d6f0" stroke-width="2"/>
-    <text x="0" y="53" text-anchor="middle" font-family="'Segoe UI', 'Microsoft YaHei', sans-serif" font-size="16" font-weight="700" letter-spacing="2.8" fill="#416b8c">SEASIDE CYCLING · 9 ARTISTS · CLICK ANY CARD FOR OSU!</text>
   </g>
 
   <!-- 3 x 3 Interactive Gallery Cards -->
